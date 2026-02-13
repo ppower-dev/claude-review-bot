@@ -11,17 +11,17 @@ PR이 처음 만들어질 때뿐만 아니라, PR에 새로운 커밋을 push할
 
 PR을 올리면, 아래처럼 Claude가 자동으로 리뷰 코멘트를 남깁니다.
 
-<img src="https://i.imgur.com/CirMlNk.png" width="700" />
+<img src="./docs/images/review-example-1.png" width="700" />
 
 <br>
 
 개선이 필요한 부분은 중요도별로 나눠서 알려줍니다.
 
-<img src="https://i.imgur.com/ZSxzIjV.png" width="700" />
+<img src="./docs/images/review-example-2.png" width="700" />
 
 <br>
 
-<img src="https://i.imgur.com/ry05INK.png" width="700" />
+<img src="./docs/images/review-example-3.png" width="700" />
 
 <br>
 <br>
@@ -81,21 +81,21 @@ Claude를 사용하려면 Anthropic API 키가 필요합니다.
 
 **3-1.** 내 레포지토리 페이지 상단에서 **Settings** 탭을 클릭합니다.
 
-<img src="https://i.imgur.com/i1mnCbT.png" width="700" />
+<img src="./docs/images/settings-tab.png" width="700" />
 
 <br>
 <br>
 
 **3-2.** 왼쪽 사이드바에서 **Secrets and variables**를 클릭하면 드롭다운이 열립니다. **Actions**를 클릭합니다.
 
-<img src="https://i.imgur.com/446kKze.png" width="700" />
+<img src="./docs/images/secrets-actions.png" width="700" />
 
 <br>
 <br>
 
 **3-3.** 초록색 **New repository secret** 버튼을 클릭합니다.
 
-<img src="https://i.imgur.com/hMUJSYb.png" width="700" />
+<img src="./docs/images/new-secret.png" width="700" />
 
 <br>
 <br>
@@ -105,7 +105,7 @@ Claude를 사용하려면 Anthropic API 키가 필요합니다.
 - **Name** : `ANTHROPIC_API_KEY` (이 이름 그대로 입력해야 합니다)
 - **Secret** : Step 2에서 복사한 API 키
 
-<img src="https://i.imgur.com/IirKl4u.png" width="700" />
+<img src="./docs/images/add-secret.png" width="700" />
 
 <br>
 
